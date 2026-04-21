@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+out/
+.cxx/
+.externalNativeBuild/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+/captures/
+
+# Kotlin
+.kotlin/
+*.kotlin_build
+
+# Local configuration
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
